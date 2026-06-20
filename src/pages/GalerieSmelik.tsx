@@ -13,7 +13,7 @@ const GalerieSmelik = () => {
       <SEOHead 
         title="Te Koop bij Smelik & Stokking"
         description="Kunstwerken van Jan Voorendt te koop bij Galerie Smelik & Stokking in Den Haag. Bronzen beelden, cortenstaal sculpturen en RVS kunst."
-        url="https://janvoorendt.nl/galerie-smelik-stokking"
+        url="https://kunstportfolio-van-jan.lovable.app/galerie-smelik-stokking"
         keywords="Jan Voorendt, Smelik Stokking, galerie, te koop, bronzen beelden, cortenstaal, RVS, Den Haag"
       />
       <Hero 

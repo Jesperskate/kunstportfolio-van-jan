@@ -14,11 +14,11 @@ const Index = () => {
   return <Layout>
       <SEOHead 
         title="Jan Voorendt | Kunstenaar"
-        description="Portfolio van Jan Voorendt - Bronzen beelden, buitenbeelden en schilderijen. Ontdek unieke kunstwerken en sculpturen van Nederlandse kunstenaar en beeldhouwer Jan Voorendt."
-        url="https://janvoorendt.nl/"
+        description="Portfolio van kunstenaar Jan Voorendt: bronzen beelden, buitensculpturen in cortenstaal en schilderijen uit Nederland."
+        url="https://kunstportfolio-van-jan.lovable.app/"
         keywords="Jan Voorendt, kunstenaar, bronzen beelden, buitenbeelden, schilderijen, sculpturen, Nederland, beeldhouwer, kunst, cortenstaal, metaalkunst"
       />
-      <Hero title="Jan Voorendt" subtitle="Bronzen beelden, buitenbeelden en schilderijen" ctaText="Bekijk de collectie" ctaLink="/bronzen-beelden" secondaryCtaText="Bestellen" secondaryCtaLink="https://www.smelik-stokking.nl/kunstenaar/jan-voorendt/" slideshow={true} fullHeight={true} />
+      <Hero title="Jan Voorendt — Bronzen beelden, buitenbeelden en schilderijen" subtitle="Portfolio van de Nederlandse kunstenaar en beeldhouwer" ctaText="Bekijk de collectie" ctaLink="/bronzen-beelden" secondaryCtaText="Bestellen" secondaryCtaLink="https://www.smelik-stokking.nl/kunstenaar/jan-voorendt/" slideshow={true} fullHeight={true} />
       
       <motion.section className="py-16 md:py-24 bg-cream" initial={{
       opacity: 0

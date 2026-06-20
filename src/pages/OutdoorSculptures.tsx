@@ -13,7 +13,7 @@ const OutdoorSculptures = () => {
       <SEOHead 
         title="Buitenbeelden"
         description="Buitensculpturen van Jan Voorendt in cortenstaal en brons. Sculpturen ontworpen voor tuin en landschap, duurzame kunstwerken voor buitenruimtes."
-        url="https://janvoorendt.nl/buitenbeelden"
+        url="https://kunstportfolio-van-jan.lovable.app/buitenbeelden"
         keywords="buitenbeelden, tuinsculpturen, cortenstaal, buitenkunst, landschapskunst, Jan Voorendt, tuinontwerp"
       />
       <Hero 

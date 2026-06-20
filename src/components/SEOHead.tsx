@@ -14,7 +14,7 @@ const SEOHead: React.FC<SEOHeadProps> = ({
   title = "Jan Voorendt | Kunstenaar",
   description = "Portfolio van Jan Voorendt - Bronzen beelden, buitenbeelden en schilderijen. Gespecialiseerd in unieke kunstwerken en sculpturen in Nederland.",
   image = "/lovable-uploads/276dbc22-5707-46e0-8738-fa5e73746a83.png",
-  url = "https://janvoorendt.nl",
+  url = "https://kunstportfolio-van-jan.lovable.app",
   type = "website",
   keywords = "Jan Voorendt, kunstenaar, bronzen beelden, buitenbeelden, schilderijen, sculpturen, kunst Nederland, beeldhouwer, metaalkunst, cortenstaal"
 }) => {
@@ -63,7 +63,7 @@ const SEOHead: React.FC<SEOHeadProps> = ({
           "name": "Jan Voorendt",
           "jobTitle": "Kunstenaar",
           "description": "Kunstenaar gespecialiseerd in bronzen beelden, buitenbeelden en schilderijen",
-          "url": "https://janvoorendt.nl",
+          "url": "https://kunstportfolio-van-jan.lovable.app",
           "image": fullImageUrl,
           "birthDate": "1958",
           "nationality": "Dutch",

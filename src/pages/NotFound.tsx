@@ -3,6 +3,7 @@ import React from 'react';
 import { useLocation } from 'react-router-dom';
 import { useEffect } from 'react';
 import Layout from '../components/Layout';
+import SEOHead from '../components/SEOHead';
 import { Link } from 'react-router-dom';
 
 const NotFound = () => {
@@ -17,6 +18,11 @@ const NotFound = () => {
 
   return (
     <Layout>
+      <SEOHead
+        title="Pagina niet gevonden (404)"
+        description="Deze pagina bestaat niet op het portfolio van Jan Voorendt. Ga terug naar de homepage om het werk te ontdekken."
+        url={`https://kunstportfolio-van-jan.lovable.app${location.pathname}`}
+      />
       <div className="min-h-[70vh] flex items-center justify-center">
         <div className="text-center px-6">
           <h1 className="text-4xl md:text-5xl font-serif font-semibold text-bronze-dark mb-4">404</h1>

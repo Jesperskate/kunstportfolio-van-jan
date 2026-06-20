@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://janvoorendt.nl/sitemap.xml
+Sitemap: https://kunstportfolio-van-jan.lovable.app/sitemap.xml
