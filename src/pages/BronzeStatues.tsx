@@ -10,7 +10,7 @@ const BronzeStatues = () => {
       <SEOHead 
         title="Bronzen Beelden"
         description="Collectie bronzen beelden van Jan Voorendt. Unieke sculpturen en kunstwerken in brons, van realistische dierensculpturen tot abstracte vormen."
-        url="https://janvoorendt.nl/bronzen-beelden"
+        url="https://kunstportfolio-van-jan.lovable.app/bronzen-beelden"
         keywords="bronzen beelden, sculpturen, brons, Jan Voorendt, dierensculpturen, abstracte kunst, Nederlandse beeldhouwer"
       />
       <Hero title="Bronzen Beelden" subtitle="Sculpturen die beweging en emotie vastleggen in tijdloos brons" />

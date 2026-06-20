@@ -13,7 +13,7 @@ const Paintings = () => {
       <SEOHead 
         title="Schilderijen"
         description="Abstracte schilderijen van Jan Voorendt. Expressieve kunstwerken met rijke kleuren en texturen, warme aardetinten en roodtinten."
-        url="https://janvoorendt.nl/schilderijen"
+        url="https://kunstportfolio-van-jan.lovable.app/schilderijen"
         keywords="schilderijen, abstracte kunst, Jan Voorendt, expressieve kunst, Nederlandse schilder, moderne kunst, kleurrijke schilderijen"
       />
       <Hero 
