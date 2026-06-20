@@ -7,7 +7,7 @@ const AboutJan = () => {
   return <Layout>
       <SEOHead 
         title="Over Jan Voorendt"
-        description="Biografie van kunstenaar Jan Voorendt (1958). Opleiding Kunstacademie Tilburg en Vakschool Schoonhoven. Gespecialiseerd in bronzen beelden, metaalbewerking en schilderkunst."
+        description="Biografie van kunstenaar Jan Voorendt (1958): Kunstacademie Tilburg, Vakschool Schoonhoven, bronzen beelden en metaalbewerking."
         url="https://kunstportfolio-van-jan.lovable.app/over-jan"
         keywords="Jan Voorendt biografie, kunstenaar Nederland, Kunstacademie Tilburg, Vakschool Schoonhoven, edelsmeden, metaalbewerking"
       />
