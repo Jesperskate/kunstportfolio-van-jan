@@ -1,33 +1,45 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://janvoorendt.nl/</loc>
+    <loc>https://kunstportfolio-van-jan.lovable.app/</loc>
     <lastmod>2024-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://janvoorendt.nl/bronzen-beelden</loc>
+    <loc>https://kunstportfolio-van-jan.lovable.app/bronzen-beelden</loc>
     <lastmod>2024-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://janvoorendt.nl/buitenbeelden</loc>
+    <loc>https://kunstportfolio-van-jan.lovable.app/buitenbeelden</loc>
     <lastmod>2024-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://janvoorendt.nl/schilderijen</loc>
+    <loc>https://kunstportfolio-van-jan.lovable.app/schilderijen</loc>
     <lastmod>2024-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://janvoorendt.nl/over-jan</loc>
+    <loc>https://kunstportfolio-van-jan.lovable.app/over-jan</loc>
     <lastmod>2024-12-19</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://kunstportfolio-van-jan.lovable.app/galerie-smelik-stokking</loc>
+    <lastmod>2025-06-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kunstportfolio-van-jan.lovable.app/pdf-a5</loc>
+    <lastmod>2025-06-20</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
   </url>
 </urlset>
