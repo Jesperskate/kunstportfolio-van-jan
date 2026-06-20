@@ -16,11 +16,17 @@ interface HeroProps {
   slideshow?: boolean;
 }
 
-const SLIDESHOW_IMAGES = allArtworks
-  .filter(a => a.image)
-  .sort(() => 0.5 - Math.random())
-  .slice(0, 8)
-  .map(a => a.image);
+const PREFERRED_FIRST_IMAGE = "/lovable-uploads/276dbc22-5707-46e0-8738-fa5e73746a83.png";
+
+const SLIDESHOW_IMAGES = (() => {
+  const artworksWithImages = allArtworks.filter(a => a.image);
+  const shuffled = [...artworksWithImages].sort(() => 0.5 - Math.random());
+  const preferredIdx = shuffled.findIndex(a => a.image === PREFERRED_FIRST_IMAGE);
+  if (preferredIdx > 0) {
+    [shuffled[0], shuffled[preferredIdx]] = [shuffled[preferredIdx], shuffled[0]];
+  }
+  return shuffled.slice(0, 8).map(a => a.image!);
+})();
 
 const Hero: React.FC<HeroProps> = ({ 
   title, 
@@ -53,11 +59,16 @@ const Hero: React.FC<HeroProps> = ({
     >
       {/* Background images */}
       {images.map((img, index) => (
-        <div
+        <img
           key={img}
-          className="absolute inset-0 bg-cover bg-center transition-opacity duration-1000"
+          src={img}
+          alt=""
+          width={1920}
+          height={1080}
+          loading={index === 0 ? "eager" : "lazy"}
+          fetchPriority={index === currentSlide ? "high" : "low"}
+          className="absolute inset-0 w-full h-full object-cover transition-opacity duration-1000"
           style={{
-            backgroundImage: `url(${img})`,
             opacity: index === currentSlide ? 1 : 0,
           }}
         />
