@@ -13,6 +13,7 @@ import Paintings from "./pages/Paintings";
 import AboutJan from "./pages/AboutJan";
 import GalerieSmelik from "./pages/GalerieSmelik";
 import FlyerPDF from "./pages/FlyerPDF";
+import Maakproces from "./pages/Maakproces";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -28,6 +29,7 @@ const App = () => (
           <Route path="/bronzen-beelden" element={<BronzeStatues />} />
           <Route path="/buitenbeelden" element={<OutdoorSculptures />} />
           <Route path="/schilderijen" element={<Paintings />} />
+          <Route path="/maakproces" element={<Maakproces />} />
           <Route path="/over-jan" element={<AboutJan />} />
           <Route path="/galerie-smelik-stokking" element={<GalerieSmelik />} />
           <Route path="/pdf-a5" element={<FlyerPDF />} />

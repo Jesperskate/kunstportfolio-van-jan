@@ -34,6 +34,7 @@ const Navbar = () => {
     { name: 'Bronzen Beelden', path: '/bronzen-beelden' },
     { name: 'Buitenbeelden', path: '/buitenbeelden' },
     { name: 'Schilderijen', path: '/schilderijen' },
+    { name: 'Maakproces', path: '/maakproces' },
     { name: 'Over Jan', path: '/over-jan' },
     { name: 'Galerie', path: '/galerie-smelik-stokking' },
   ];

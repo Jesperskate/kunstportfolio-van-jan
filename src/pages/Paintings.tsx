@@ -4,6 +4,7 @@ import Layout from '../components/Layout';
 import Hero from '../components/Hero';
 import ArtworkGrid from '../components/ArtworkGrid';
 import SEOHead from '../components/SEOHead';
+import ArtworkSchema from '../components/ArtworkSchema';
 import { paintings } from '../data/artworks';
 import { motion } from 'framer-motion';
 
@@ -16,6 +17,7 @@ const Paintings = () => {
         url="https://kunstportfolio-van-jan.lovable.app/schilderijen"
         keywords="schilderijen, abstracte kunst, Jan Voorendt, expressieve kunst, Nederlandse schilder, moderne kunst, kleurrijke schilderijen"
       />
+      <ArtworkSchema artworks={paintings} listName="Schilderijen van Jan Voorendt" url="https://kunstportfolio-van-jan.lovable.app/schilderijen" />
       <Hero 
         title="Schilderijen"
         subtitle="Expressieve werken die kleur, textuur en emotie verkennen"

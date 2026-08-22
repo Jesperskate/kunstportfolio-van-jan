@@ -4,6 +4,7 @@ import Layout from '../components/Layout';
 import Hero from '../components/Hero';
 import ArtworkGrid from '../components/ArtworkGrid';
 import SEOHead from '../components/SEOHead';
+import ArtworkSchema from '../components/ArtworkSchema';
 import { outdoorSculptures } from '../data/artworks';
 import { motion } from 'framer-motion';
 
@@ -16,6 +17,7 @@ const OutdoorSculptures = () => {
         url="https://kunstportfolio-van-jan.lovable.app/buitenbeelden"
         keywords="buitenbeelden, tuinsculpturen, cortenstaal, buitenkunst, landschapskunst, Jan Voorendt, tuinontwerp"
       />
+      <ArtworkSchema artworks={outdoorSculptures} listName="Buitenbeelden van Jan Voorendt" url="https://kunstportfolio-van-jan.lovable.app/buitenbeelden" />
       <Hero 
         title="Buitenbeelden"
         subtitle="Sculpturen die dialoog aangaan met de natuurlijke omgeving"
