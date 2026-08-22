@@ -3,6 +3,7 @@ import Layout from '../components/Layout';
 import Hero from '../components/Hero';
 import ArtworkGrid from '../components/ArtworkGrid';
 import SEOHead from '../components/SEOHead';
+import ArtworkSchema from '../components/ArtworkSchema';
 import { bronzeSculptures } from '../data/artworks';
 import { motion } from 'framer-motion';
 const BronzeStatues = () => {
@@ -13,6 +14,7 @@ const BronzeStatues = () => {
         url="https://kunstportfolio-van-jan.lovable.app/bronzen-beelden"
         keywords="bronzen beelden, sculpturen, brons, Jan Voorendt, dierensculpturen, abstracte kunst, Nederlandse beeldhouwer"
       />
+      <ArtworkSchema artworks={bronzeSculptures} listName="Bronzen beelden van Jan Voorendt" url="https://kunstportfolio-van-jan.lovable.app/bronzen-beelden" />
       <Hero title="Bronzen Beelden" subtitle="Sculpturen die beweging en emotie vastleggen in tijdloos brons" />
       
       <section className="py-12 md:py-16">
