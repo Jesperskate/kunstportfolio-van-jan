@@ -12,6 +12,7 @@ export interface Artwork {
   dimensions?: string;
   material?: string;
   isNew?: boolean;
+  isSold?: boolean;
   price?: string;
   galleryUrl?: string;
 }
