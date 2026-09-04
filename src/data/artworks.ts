@@ -226,6 +226,17 @@ export const paintings: Artwork[] = [
     year: "2022",
     dimensions: "100 x 120 cm",
     material: "Acryl op doek"
+  },
+  {
+    id: 24,
+    title: "Tussen Rood en Goud",
+    category: "Schilderijen",
+    image: "/lovable-uploads/schilderij-rood-goud-verkocht.jpeg",
+    description: "Een expressief abstract schilderij waarin warm goud en diep rood met elkaar dansen. Witte, zwarte en okergele lijnen doorsnijden het doek en creëren een krachtig ritme. De spontane verfstreken en texturen geven het werk een levendige energie.",
+    year: "Onbekend",
+    dimensions: "100 x 100 cm",
+    material: "Gemengde techniek op doek",
+    isSold: true
   }
 ];
 
