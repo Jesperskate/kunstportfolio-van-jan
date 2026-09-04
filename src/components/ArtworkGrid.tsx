@@ -70,6 +70,11 @@ const ArtworkGrid: React.FC<ArtworkGridProps> = ({ artworks }) => {
                 Nieuw
               </span>
             )}
+            {artwork.isSold && (
+              <span className="absolute top-3 right-3 z-10 bg-bronze-dark text-white text-xs font-semibold px-2.5 py-1 rounded-full shadow-md">
+                Verkocht
+              </span>
+            )}
             <img 
               src={artwork.image} 
               alt={artwork.title} 
@@ -105,8 +110,14 @@ const ArtworkGrid: React.FC<ArtworkGridProps> = ({ artworks }) => {
               <div className="md:w-1/2 space-y-4">
                 <h2 className="text-2xl font-serif font-semibold text-bronze-dark">{selectedArtwork.title}</h2>
                 
+                {selectedArtwork.isSold && (
+                  <span className="inline-block bg-bronze-dark text-white text-xs font-semibold px-3 py-1 rounded-full mt-2">
+                    Verkocht
+                  </span>
+                )}
+                
                 {selectedArtwork.year && (
-                  <p className="text-gray-500">{selectedArtwork.year}</p>
+                  <p className="text-gray-500 mt-2">{selectedArtwork.year}</p>
                 )}
                 
                 {selectedArtwork.description && (
