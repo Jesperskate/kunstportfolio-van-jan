@@ -1,4 +1,7 @@
 import { Artwork } from '../components/ArtworkGrid';
+import boogInRoest1 from '../assets/boog-in-roest-1.jpeg.asset.json';
+import boogInRoest2 from '../assets/boog-in-roest-2.jpeg.asset.json';
+import boogInRoest3 from '../assets/boog-in-roest-3.jpeg.asset.json';
 
 // Bronze sculptures
 export const bronzeSculptures: Artwork[] = [
@@ -151,6 +154,18 @@ export const outdoorSculptures: Artwork[] = [
     year: "2026",
     dimensions: "200 x 100 x 100 cm",
     material: "Cortenstaal (laswerk)",
+    isNew: true
+  },
+  {
+    id: 25,
+    title: "Boog in Roest",
+    category: "Buitenbeelden",
+    image: boogInRoest1.url,
+    images: [boogInRoest1.url, boogInRoest2.url, boogInRoest3.url],
+    description: "Een boog van elf gelaste, verroeste stalen blokjes die in wisselende hoeken aan elkaar zijn gezet en rusten op drie ruwe houten voetblokjes. De ene poot stijgt bijna verticaal op, de andere draait zich in beweging naar de basis — een spanningsveld tussen strakke geometrie en spontane vorm.",
+    year: "2026",
+    material: "Verroest staal op houten voetblokjes",
+    price: "Op aanvraag",
     isNew: true
   }
 ];

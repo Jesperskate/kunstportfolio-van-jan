@@ -7,6 +7,7 @@ export interface Artwork {
   title: string;
   category: string;
   image: string;
+  images?: string[];
   description?: string;
   year?: string;
   dimensions?: string;
@@ -23,9 +24,11 @@ interface ArtworkGridProps {
 
 const ArtworkGrid: React.FC<ArtworkGridProps> = ({ artworks }) => {
   const [selectedArtwork, setSelectedArtwork] = useState<Artwork | null>(null);
+  const [modalImage, setModalImage] = useState<string>('');
 
   const openModal = (artwork: Artwork) => {
     setSelectedArtwork(artwork);
+    setModalImage(artwork.image);
     document.body.style.overflow = 'hidden';
   };
 
@@ -102,10 +105,32 @@ const ArtworkGrid: React.FC<ArtworkGridProps> = ({ artworks }) => {
             <div className="flex flex-col md:flex-row gap-8">
               <div className="md:w-1/2">
                 <img 
-                  src={selectedArtwork.image} 
+                  src={modalImage} 
                   alt={selectedArtwork.title} 
                   className="w-full h-auto rounded-md"
                 />
+                {selectedArtwork.images && selectedArtwork.images.length > 1 && (
+                  <div className="flex gap-2 mt-3">
+                    {selectedArtwork.images.map((img, index) => (
+                      <button
+                        key={img}
+                        type="button"
+                        onClick={() => setModalImage(img)}
+                        className={`w-16 h-16 rounded-md overflow-hidden border-2 transition-all ${
+                          modalImage === img
+                            ? 'border-bronze'
+                            : 'border-transparent opacity-60 hover:opacity-100'
+                        }`}
+                      >
+                        <img
+                          src={img}
+                          alt={`${selectedArtwork.title} — beeld ${index + 1}`}
+                          className="w-full h-full object-cover"
+                        />
+                      </button>
+                    ))}
+                  </div>
+                )}
               </div>
               <div className="md:w-1/2 space-y-4">
                 <h2 className="text-2xl font-serif font-semibold text-bronze-dark">{selectedArtwork.title}</h2>
