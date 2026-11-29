@@ -158,7 +158,7 @@ export const outdoorSculptures: Artwork[] = [
   },
   {
     id: 25,
-    title: "Blokkenboog",
+    title: "Jericho",
     category: "Buitenbeelden",
     image: boogInRoest1.url,
     images: [boogInRoest1.url, boogInRoest2.url, boogInRoest3.url],
