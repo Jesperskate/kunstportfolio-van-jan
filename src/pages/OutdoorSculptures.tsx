@@ -14,10 +14,10 @@ const OutdoorSculptures = () => {
       <SEOHead 
         title="Buitenbeelden"
         description="Buitensculpturen van Jan Voorendt in cortenstaal en brons. Sculpturen ontworpen voor tuin en landschap, duurzame kunstwerken voor buitenruimtes."
-        url="https://kunstportfolio-van-jan.lovable.app/buitenbeelden"
+        url="https://janvoorendt.nl/buitenbeelden"
         keywords="buitenbeelden, tuinsculpturen, cortenstaal, buitenkunst, landschapskunst, Jan Voorendt, tuinontwerp"
       />
-      <ArtworkSchema artworks={outdoorSculptures} listName="Buitenbeelden van Jan Voorendt" url="https://kunstportfolio-van-jan.lovable.app/buitenbeelden" />
+      <ArtworkSchema artworks={outdoorSculptures} listName="Buitenbeelden van Jan Voorendt" url="https://janvoorendt.nl/buitenbeelden" />
       <Hero 
         title="Buitenbeelden"
         subtitle="Sculpturen die dialoog aangaan met de natuurlijke omgeving"

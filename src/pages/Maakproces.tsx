@@ -65,7 +65,7 @@ const Maakproces = () => {
       <SEOHead
         title="Maakproces: hoe wordt een bronzen beeld gemaakt?"
         description="Stap voor stap: hoe maak je een bronzen beeld? Jan Voorendt legt het cire perdue (verloren was) proces uit, van wasmodel tot patina."
-        url="https://kunstportfolio-van-jan.lovable.app/maakproces"
+        url="https://janvoorendt.nl/maakproces"
         type="article"
         keywords="hoe wordt een bronzen beeld gemaakt, hoe maak je een bronzen beeld, cire perdue, verloren was methode, bronsgieten, patina, Jan Voorendt"
       />

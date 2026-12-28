@@ -14,10 +14,10 @@ const Paintings = () => {
       <SEOHead 
         title="Schilderijen"
         description="Abstracte schilderijen van Jan Voorendt. Expressieve kunstwerken met rijke kleuren en texturen, warme aardetinten en roodtinten."
-        url="https://kunstportfolio-van-jan.lovable.app/schilderijen"
+        url="https://janvoorendt.nl/schilderijen"
         keywords="schilderijen, abstracte kunst, Jan Voorendt, expressieve kunst, Nederlandse schilder, moderne kunst, kleurrijke schilderijen"
       />
-      <ArtworkSchema artworks={paintings} listName="Schilderijen van Jan Voorendt" url="https://kunstportfolio-van-jan.lovable.app/schilderijen" />
+      <ArtworkSchema artworks={paintings} listName="Schilderijen van Jan Voorendt" url="https://janvoorendt.nl/schilderijen" />
       <Hero 
         title="Schilderijen"
         subtitle="Expressieve werken die kleur, textuur en emotie verkennen"

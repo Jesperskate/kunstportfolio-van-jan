@@ -8,7 +8,7 @@ interface ArtworkSchemaProps {
   url: string;
 }
 
-const SITE = 'https://kunstportfolio-van-jan.lovable.app';
+const SITE = 'https://janvoorendt.nl';
 
 const ArtworkSchema: React.FC<ArtworkSchemaProps> = ({ artworks, listName, url }) => {
   const schema = {

@@ -21,7 +21,7 @@ const NotFound = () => {
       <SEOHead
         title="Pagina niet gevonden (404)"
         description="Deze pagina bestaat niet op het portfolio van Jan Voorendt. Ga terug naar de homepage om het werk te ontdekken."
-        url={`https://kunstportfolio-van-jan.lovable.app${location.pathname}`}
+        url={`https://janvoorendt.nl${location.pathname}`}
       />
       <div className="min-h-[70vh] flex items-center justify-center">
         <div className="text-center px-6">

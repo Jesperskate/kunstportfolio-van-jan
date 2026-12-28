@@ -6,7 +6,7 @@ const FlyerPDF = () => {
       <SEOHead
         title="A5 Flyer (PDF) — Jan Voorendt Portfolio"
         description="Bekijk en download de printbare A5 flyer van Jan Voorendt: overzicht van bronzen beelden, buitensculpturen en schilderijen."
-        url="https://kunstportfolio-van-jan.lovable.app/pdf-a5"
+        url="https://janvoorendt.nl/pdf-a5"
         keywords="Jan Voorendt flyer, A5 flyer PDF, kunstenaar flyer, bronzen beelden flyer"
       />
       <div className="w-full max-w-4xl">

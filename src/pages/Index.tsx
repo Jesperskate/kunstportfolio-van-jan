@@ -15,7 +15,7 @@ const Index = () => {
       <SEOHead 
         title="Jan Voorendt | Kunstenaar"
         description="Portfolio van kunstenaar Jan Voorendt: bronzen beelden, buitensculpturen in cortenstaal en schilderijen uit Nederland."
-        url="https://kunstportfolio-van-jan.lovable.app/"
+        url="https://janvoorendt.nl/"
         keywords="Jan Voorendt, kunstenaar, bronzen beelden, buitenbeelden, schilderijen, sculpturen, Nederland, beeldhouwer, kunst, cortenstaal, metaalkunst"
       />
       <Hero title="Jan Voorendt — Bronzen beelden, buitenbeelden en schilderijen" subtitle="Portfolio van de Nederlandse kunstenaar en beeldhouwer" ctaText="Bekijk de collectie" ctaLink="/bronzen-beelden" secondaryCtaText="Bestellen" secondaryCtaLink="https://www.smelik-stokking.nl/kunstenaar/jan-voorendt/" slideshow={true} fullHeight={true} />

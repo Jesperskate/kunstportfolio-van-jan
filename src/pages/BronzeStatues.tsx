@@ -11,10 +11,10 @@ const BronzeStatues = () => {
       <SEOHead 
         title="Bronzen Beelden"
         description="Collectie bronzen beelden van Jan Voorendt. Unieke sculpturen en kunstwerken in brons, van realistische dierensculpturen tot abstracte vormen."
-        url="https://kunstportfolio-van-jan.lovable.app/bronzen-beelden"
+        url="https://janvoorendt.nl/bronzen-beelden"
         keywords="bronzen beelden, sculpturen, brons, Jan Voorendt, dierensculpturen, abstracte kunst, Nederlandse beeldhouwer"
       />
-      <ArtworkSchema artworks={bronzeSculptures} listName="Bronzen beelden van Jan Voorendt" url="https://kunstportfolio-van-jan.lovable.app/bronzen-beelden" />
+      <ArtworkSchema artworks={bronzeSculptures} listName="Bronzen beelden van Jan Voorendt" url="https://janvoorendt.nl/bronzen-beelden" />
       <Hero title="Bronzen Beelden" subtitle="Sculpturen die beweging en emotie vastleggen in tijdloos brons" />
       
       <section className="py-12 md:py-16">
